@@ -1,0 +1,438 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family:"Fira Sans", sans-serif; 
+}
+
+header {
+    width: 1290px;
+    background-color: #023047;
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+header img{
+    padding-left: 50px;
+}
+
+
+nav ul {
+    list-style-type: none;
+    width: 800px;
+    display: flex;
+    margin: 0px auto;
+}
+
+nav ul li {
+    flex: 1;
+    margin: 50px auto;
+    text-align: center; 
+}
+
+h1 {
+    font-size: 70px;
+    padding-top: 270px;
+}
+
+figure {
+    width: 645px;
+    height: 400px;
+}
+
+figure img {
+    margin: 80px 100px;
+    height: 250px;
+    width: 450px;
+    border-radius: 2%;
+}
+
+h2 {
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    text-align: left;
+    font-size: 40px;
+    color: rgb(184, 140, 59);
+}
+
+article {
+    width: calc(100% / 3 - 100px);
+    background-color: rgb(13, 131, 191);
+    height: auto;
+    border-radius: 2%;
+    padding: 20px;
+    list-style-position: inside;
+}
+
+article p{
+    padding-left: 20px;
+    width: 60%;
+}
+
+
+section article img {
+    margin: 20px;
+    width: 80px;
+}
+
+h3 {
+    margin: 20px;
+    font-size: 25px;
+    height: 30px;
+}
+
+ul {
+    margin: 20px 0px;
+    width: 100%;
+}
+
+li{
+    padding: 5px 0px;
+    font-size: 15px;
+}
+
+label {
+    display: block;
+    padding: 15px 0px;
+    font-size: 25px;
+    color: white;
+}
+
+input[type="text"], input[type="email"]{
+    width: 100%;
+    padding: 10px 0px;
+}
+
+input[type="radio"]+label, input[type="checkbox"]+label{
+    display: inline;
+}
+
+input[type="submit"]{
+    background-color: #023047;
+    color: aliceblue;
+    padding: 20px;
+    margin: 20px 80px;
+    font-size: 18px;
+    width: 100%;
+}
+
+input[type="submit"]:hover{
+    background-color: brown;
+    cursor: pointer;
+}
+
+section article div{
+    display: flex;
+
+}
+
+table{
+    width: 1100px;
+    margin: 0px auto;
+    border-collapse: collapse;
+}
+
+th{
+    background-color: rgb(33, 33, 33);
+}
+
+th,td{
+    padding: 20px;
+    font-size: 30px;
+    color: rgb(184, 140, 59);
+}
+
+table img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+legend{
+    font-size: 35px;
+    color: rgb(184, 140, 59);
+    padding-top: 20px;
+}
+
+section div article:nth-child(1) {
+    margin-left: 80px;
+}
+
+section div article:nth-child(4) {
+    margin-left: 80px;
+}
+
+footer{
+    width: 1290px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 20px;
+    margin: auto;
+    text-align: center;
+    background-color: gray;
+
+}
+
+.celda-imagen {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cotenedorDeTickets {
+    width: 1290px;
+    margin: 0px  auto;
+    background-color: rgb(60 55 61);
+    padding-bottom: 80px;
+}
+
+.divCaratula p{
+    font-size: 30px;
+    width: 50%;
+    margin: 20px auto;
+}
+    
+.informacion {
+    width: 1290px;
+    margin: 0px  auto;
+    display: flex;
+    background-color: #023047;
+    height: auto;
+
+}
+
+.contenedorDelEvento {
+    font-style: italic;
+    color: rgb(184, 140, 59);
+    text-align: left;
+}
+.contenedorDeInfoDelEvento{
+    width: 500px;
+    margin: 60px auto;
+}
+.informacionDia { 
+    display: flex;
+    width: 300px;
+}
+
+.informacionDia p:nth-child(2){ 
+    width: 250px;
+    padding-left: 20px;
+}
+
+.divCaratula{
+    text-align: center;
+    font-weight:bold;
+    color: rgb(184, 140, 59)
+}
+
+.caratula{
+    width: 1290px;
+    background-image: url(Imagenes/PROYECTO\ DEPORTIVO1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 720px;
+    margin: 0px auto;
+}
+
+.contenedorDeServicios{
+    width: 1290px;
+    margin: 0px  auto;
+    background-image: url(Imagenes/fondoDeServicios.jpg);
+    background-repeat: no-repeat;
+    height: auto;
+    background-size: cover;
+}
+
+.seccionDeTickets{
+    display: flex;
+    width: 100%;
+    margin: 0 150px;
+    gap: 100px;
+}
+
+.btnA {
+    display: block;
+    color: wheat;
+    border-radius: 5px;
+    background-color: #023047;
+    width: auto;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    text-decoration: none;
+    font-size: 20px;
+
+}
+
+.btnA:hover{
+    background-color: salmon;
+    cursor: pointer;
+}
+
+.novedades{
+    width: 1290px;
+    margin: 0px  auto;
+    background-color: #023047;
+    display: flex;
+}
+
+.novedades article{
+    text-align: center;
+    margin: 100px 100px;
+    width: auto;
+
+}
+
+.novedades article:last-child{
+    padding: 0px;
+    height: 200px;
+    margin-top: 490px;
+}
+
+.contenedorDivNov{
+    width: 100%;
+    margin: 0px 80px;
+    border: none;
+}
+
+.invitados{
+    width: 1290px;
+    margin: 0px  auto;
+    background-color: #023047;
+    text-align: center;
+}
+
+.invitados p{
+    width: 800px;
+    margin: 20px  auto;
+    text-align: center;
+    color: rgb(184, 140, 59);
+}
+
+.h2IdTickets {
+    text-align: center;
+    color: rgb(184, 140, 59);
+}
+
+.precio{
+    display: flex;
+    flex-direction: column
+}
+
+.imgGrid article p{
+    width: auto;
+    margin: 0px;
+    padding: 0px;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.imgGrid{
+    width: 1200px;
+    margin: 200px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    margin: auto;
+    padding: 40px;
+    gap: 10px;
+}
+
+.imgGrid article:first-child{
+    background-image: url(Imagenes/Sofia\ Romano.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-row: span 2;
+    width: auto;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+
+}
+
+.imgGrid article:nth-child(2){
+    background-image: url(Imagenes/Dolores\ Moreira.jpg);
+    background-repeat: no-repeat;
+    height: auto;
+    width: auto;
+    background-size: cover;
+    grid-column: span 2;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+
+}
+
+.imgGrid article:nth-child(3){
+    background-image: url(Imagenes/Martinlasa.jpg);
+    background-repeat: no-repeat;
+    height: auto;
+    width: auto;
+    background-size: cover;
+
+}
+
+.imgGrid article:nth-child(4){
+    background-image: url(Imagenes/Rodrigo\ Romano.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    width: auto;
+    grid-row: span 2;
+    background-position: center;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.imgGrid article:nth-child(5){
+    background-image: url(Imagenes/Ana\ Ines\ Martinez.jpg);
+    background-repeat: no-repeat;
+    height: auto;
+    width: auto;
+    background-size: cover;
+
+}
+
+.imgGrid article:nth-child(6){
+    background-image: url(Imagenes/Eduardo\ \ Rivas.jpg);
+    background-repeat: no-repeat;
+    height: 300px;
+    width: auto;
+    background-size: cover;
+
+}
+
+.idPNovedades{
+    font-size: 25px;
+    color: white;
+}
+
+#divDeArticulos{
+    display: flex;
+    flex-wrap: wrap;
+    height: auto;
+    gap: 12px;
+    padding: 20px;
+}
+
+#divDeFondo{
+    margin: 0px 100px;
+}
+
+#divDeFondo p{
+    width: 40%;
+}
+
+
+
